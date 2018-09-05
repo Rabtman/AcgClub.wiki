@@ -8,8 +8,9 @@
 > https://rabtman.com/api/v2/acgclub/pictures
 
 
+
 > 获取指定类别的壁纸
-> https://rabtman.com/api/v2/acgclub/pictures/category/<type>
+> https://rabtman.com/api/v2/acgclub/pictures/category/\<type>
 
 #### 支持格式
 
@@ -21,12 +22,12 @@
 
 #### 请求参数
 
-| 参数     | 必选    | 类型     | 说明                                       |
-| :----- | :---- | :----- | ---------------------------------------- |
-| <type> | false | string | 路径参数，通过该参数获取指定类型的壁纸；目前支持的类别：`moeimg`、`cosplay`、`gamersky` |
-| offset | false | int    | 请求的页码，默认值为：1                             |
-| limit  | false | int    | 每一页返回的结果数，默认值为：20，取值范围：20~60             |
-| query  | false | string | 搜索关键字                                    |
+| 参数      | 必选    | 类型     | 说明                                       |
+| :------ | :---- | :----- | ---------------------------------------- |
+| \<type> | false | string | 路径参数，通过该参数获取指定类型的壁纸；目前支持的类别：`moeimg`、`cosplay`、`gamersky` |
+| offset  | false | int    | 请求的页码，默认值为：1                             |
+| limit   | false | int    | 每一页返回的结果数，默认值为：20，取值范围：20~60             |
+| query   | false | string | 搜索关键字                                    |
 
 #### 返回字段
 
