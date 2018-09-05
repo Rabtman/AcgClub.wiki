@@ -1,16 +1,16 @@
-##Comic Pictures APIs
+## Comic Pictures APIs
 
 ### 1. Get the List of Comic Pictures
 
 #### URL
 
-> Get all categories of pictures
-> https://rabtman.com/api/v2/acgclub/pictures
+* Get all categories of pictures :
 
+  `https://rabtman.com/api/v2/acgclub/pictures`
 
+* Get pictures of the specified category :
 
-> Get pictures of the specified category
-> https://rabtman.com/api/v2/acgclub/pictures/category/{type}
+  `https://rabtman.com/api/v2/acgclub/pictures/category/{type}`
 
 #### Supported Formats
 
