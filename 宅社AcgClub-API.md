@@ -12,7 +12,7 @@
 
 * 获取指定类别的壁纸
 
-  `https://rabtman.com/api/v2/acgclub/pictures/category/{type}`
+  `https://rabtman.com/api/v2/acgclub/category/{type}/pictures`
 
 #### 支持格式
 
